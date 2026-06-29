@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator App</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+</head>
+<body class="bg-gray-200 flex justify-center min-h-screen items-center  ">
+
+    <!-- calculator  -->
+     <div class="p-5 rounded-lg bg-white shadow-lg ">
+        <!-- display -->
+        <div class="border w-[380px] text-right h-20 flex justify-end pr-3  items-center  rounded-xl bg-gray-600 text-white font-bold text-4xl ">
+            <h2>0.1120</h2>
+        </div>
+         <!-- numbers -->
+        <div class="grid grid-cols-4 gap-4 mt-3">
+            <!-- rows 1 -->
+             <button data-value="clear" class="bg-yellow-400 p-2 h-16 cursor-pointer text-white font-bold text-2xl rounded-xl hover:bg-yellow-600 col-span-1">
+                DEL
+             </button>
+             <button data-value="backspace" class="bg-orange-500 p-2 h-16 cursor-pointer text-white font-bold text-2xl rounded-xl hover:bg-orange-700 col-span-2">
+                C
+             </button>
+
+             <button data-value="+" class="bg-blue-400 p-2 h-16 cursor-pointer text-white font-bold text-2xl rounded-xl hover:bg-blue-600 col-span-1">+</button>
+             <!-- rows 2 -->
+              <button data-value="1" class="bg-gray-400 p-2 h-16 cursor-pointer text-white font-bold text-2xl rounded-xl hover:bg-gray-700">1</button>
+              <button data-value="2" class="bg-gray-400 p-2 h-16 cursor-pointer text-white font-bold text-2xl rounded-xl hover:bg-gray-700">2</button>
+              <button data-value="3" class="bg-gray-400 p-2 h-16 cursor-pointer text-white font-bold text-2xl rounded-xl hover:bg-gray-700">3</button>
+
+              <button data-value="-" class="bg-red-400 p-2 h-16 cursor-pointer text-white font-bold text-2xl rounded-xl hover:bg-red-600">-</button>
+
+              <!-- rows 3 -->
+               <button data-value="4" class="bg-gray-400 p-2 h-16 cursor-pointer text-white font-bold text-2xl rounded-xl hover:bg-gray-700">4</button>
+              <button data-value="5" class="bg-gray-400 p-2 h-16 cursor-pointer text-white font-bold text-2xl rounded-xl hover:bg-gray-700">5</button>
+              <button data-value="6" class="bg-gray-400 p-2 h-16 cursor-pointer text-white font-bold text-2xl rounded-xl hover:bg-gray-700">6</button>
+
+              <button data-value="*" class="bg-orange-400 p-2 h-16 cursor-pointer text-white font-bold text-2xl rounded-xl hover:bg-orange-600">x</button>
+
+              <!-- rows 4 -->
+             <button data-value="7" class="bg-gray-400 p-2 h-16 cursor-pointer text-white font-bold text-2xl rounded-xl hover:bg-gray-700">7</button>
+              <button data-value="8" class="bg-gray-400 p-2 h-16 cursor-pointer text-white font-bold text-2xl rounded-xl hover:bg-gray-700">8</button>
+              <button data-value="9" class="bg-gray-400 p-2 h-16 cursor-pointer text-white font-bold text-2xl rounded-xl hover:bg-gray-700">9</button>
+
+              <button data-value="/" class="bg-pink-400 p-2 h-16 cursor-pointer text-white font-bold text-2xl rounded-xl hover:bg-pink-600">/</button>
+
+              <!-- rows 5 -->
+               <button data-value="." class="bg-gray-700 p-2 h-16 cursor-pointer text-white font-bold text-2xl rounded-xl hover:bg-gray-900">.</button>
+              <button data-value="0" class="bg-gray-400 p-2 h-16 cursor-pointer text-white font-bold text-2xl rounded-xl hover:bg-gray-700">0</button>
+
+              <button data-value="=" class="bg-green-400 p-2 h-16 cursor-pointer text-white font-bold text-2xl rounded-xl hover:bg-green-600 col-span-2 ">=</button>
+        </div>
+     </div>
+    <script src="main.js"></script>
+</body>
+</html>
